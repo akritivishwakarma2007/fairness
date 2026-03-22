@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+fairlearn
+pandas
+openpyxl
+weasyprint
+matplotlib
+scikit-learn
+python-multipart
+psycopg2-binary
